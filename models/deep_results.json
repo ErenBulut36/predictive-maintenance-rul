@@ -1,0 +1,64 @@
+{
+  "cnn1d": {
+    "model_key": "cnn1d",
+    "display_name": "1D-CNN (Temporal ConvNet)",
+    "category": "Derin Öğrenme (PyTorch)",
+    "device": "cuda (NVIDIA GeForce RTX 3060 Laptop GPU)",
+    "seq_len": 30,
+    "num_channels": 43,
+    "train_seconds": 25.89,
+    "cv_metrics": {
+      "rmse": 13.3189,
+      "mae": 10.9525,
+      "r2": 0.8979,
+      "nasa_score": 42734.39,
+      "nasa_mean_score": 2.0714,
+      "early_rate_pct": 81.19,
+      "late_rate_pct": 18.66,
+      "mean_bias": -8.0272,
+      "max_late_error": 49.13
+    },
+    "test_metrics": {
+      "rmse": 15.902,
+      "mae": 12.7579,
+      "r2": 0.8536,
+      "nasa_score": 291.77,
+      "nasa_mean_score": 2.9177,
+      "early_rate_pct": 79.0,
+      "late_rate_pct": 21.0,
+      "mean_bias": -9.1174,
+      "max_late_error": 34.5
+    }
+  },
+  "bilstm": {
+    "model_key": "bilstm",
+    "display_name": "Attention Bi-LSTM",
+    "category": "Derin Öğrenme (PyTorch)",
+    "device": "cuda (NVIDIA GeForce RTX 3060 Laptop GPU)",
+    "seq_len": 30,
+    "num_channels": 43,
+    "train_seconds": 30.78,
+    "cv_metrics": {
+      "rmse": 8.8584,
+      "mae": 5.6884,
+      "r2": 0.9548,
+      "nasa_score": 29943.05,
+      "nasa_mean_score": 1.4514,
+      "early_rate_pct": 56.43,
+      "late_rate_pct": 43.54,
+      "mean_bias": 0.0976,
+      "max_late_error": 52.71
+    },
+    "test_metrics": {
+      "rmse": 12.597,
+      "mae": 9.1441,
+      "r2": 0.9081,
+      "nasa_score": 257.68,
+      "nasa_mean_score": 2.5768,
+      "early_rate_pct": 49.0,
+      "late_rate_pct": 51.0,
+      "mean_bias": 0.4319,
+      "max_late_error": 42.14
+    }
+  }
+}

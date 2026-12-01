@@ -1,0 +1,25 @@
+column,type,code,name_tr,unit,mean,std,min,max,nunique,spearman_rul,pearson_rul,abs_spearman,decision
+op_setting_1,op_setting,op_setting_1,op_setting_1,-,-1e-05,0.002187,-0.0087,0.0087,158,-0.0035,-0.0056,0.0035,Tek çalışma koşulu — gürültü düzeyinde operasyonel ayar
+op_setting_2,op_setting,op_setting_2,op_setting_2,-,0.0,0.000293,-0.0006,0.0006,13,-0.0045,-0.0071,0.0045,Tek çalışma koşulu — gürültü düzeyinde operasyonel ayar
+op_setting_3,op_setting,op_setting_3,op_setting_3,-,100.0,0.0,100.0,100.0,1,0.0,0.0,0.0,Sabit / sıfır varyans
+s1,sensor,T2,Fan Giriş Toplam Sıcaklığı,°R,518.67,0.0,518.67,518.67,1,0.0,0.0,0.0,Sabit / sıfır varyans
+s2,sensor,T24,LPC Çıkış Toplam Sıcaklığı,°R,642.68093,0.500053,641.21,644.53,310,-0.6311,-0.6785,0.6311,Tutuldu (bilgi taşıyıcı)
+s3,sensor,T30,HPC Çıkış Toplam Sıcaklığı,°R,1590.52312,6.13115,1571.04,1616.91,3012,-0.6087,-0.655,0.6087,Tutuldu (bilgi taşıyıcı)
+s4,sensor,T50,LPT Çıkış Toplam Sıcaklığı,°R,1408.93378,9.000605,1382.25,1441.49,4051,-0.7045,-0.7572,0.7045,Tutuldu (bilgi taşıyıcı)
+s5,sensor,P2,Fan Giriş Basıncı,psia,14.62,0.0,14.62,14.62,1,0.0,0.0,0.0,Sabit / sıfır varyans
+s6,sensor,P15,Bypass Kanalı Toplam Basıncı,psia,21.6098,0.001389,21.6,21.61,2,-0.1173,-0.1083,0.1173,Yalnızca 2 tekil değer ve çok zayıf RUL korelasyonu
+s7,sensor,P30,HPC Çıkış Toplam Basıncı,psia,553.36771,0.885092,549.85,556.06,513,0.6824,0.733,0.6824,Tutuldu (bilgi taşıyıcı)
+s8,sensor,Nf,Fiziksel Fan Devri,rpm,2388.09665,0.070985,2387.9,2388.56,53,-0.5727,-0.6246,0.5727,Tutuldu (bilgi taşıyıcı)
+s9,sensor,Nc,Fiziksel Çekirdek Devri,rpm,9065.24294,22.08288,9021.73,9244.59,6403,-0.3273,-0.4622,0.3273,Tutuldu (bilgi taşıyıcı)
+s10,sensor,epr,Motor Basınç Oranı (EPR),oran,1.3,0.0,1.3,1.3,1,0.0,0.0,0.0,Sabit / sıfır varyans
+s11,sensor,Ps30,HPC Çıkış Statik Basıncı,psia,47.54117,0.267087,46.85,48.53,159,-0.7199,-0.7752,0.7199,Tutuldu (bilgi taşıyıcı)
+s12,sensor,phi,Yakıt Akışı / Ps30 Oranı,pps/psi,521.41347,0.737553,518.69,523.38,427,0.6954,0.7489,0.6954,Tutuldu (bilgi taşıyıcı)
+s13,sensor,NRf,Düzeltilmiş Fan Devri,rpm,2388.09615,0.071919,2387.88,2388.56,56,-0.5723,-0.624,0.5723,Tutuldu (bilgi taşıyıcı)
+s14,sensor,NRc,Düzeltilmiş Çekirdek Devri,rpm,8143.75272,19.076176,8099.94,8293.72,6078,-0.2086,-0.3698,0.2086,Tutuldu (bilgi taşıyıcı)
+s15,sensor,BPR,Bypass Oranı (BPR),oran,8.44215,0.037505,8.3249,8.5848,1918,-0.6698,-0.7209,0.6698,Tutuldu (bilgi taşıyıcı)
+s16,sensor,farB,Yanma Odası Yakıt-Hava Oranı,oran,0.03,0.0,0.03,0.03,1,0.0,0.0,0.0,Sabit / sıfır varyans
+s17,sensor,htBleed,Hava Tahliye Entalpisi (Bleed),btu/lbm,393.21065,1.548763,388.0,400.0,13,-0.6353,-0.6808,0.6353,Tutuldu (bilgi taşıyıcı)
+s18,sensor,Nf_dmd,Talep Edilen Fan Devri,rpm,2388.0,0.0,2388.0,2388.0,1,0.0,0.0,0.0,Sabit / sıfır varyans
+s19,sensor,PCNfR_dmd,Talep Edilen Düzeltilmiş Fan Devri,%,100.0,0.0,100.0,100.0,1,0.0,0.0,0.0,Sabit / sıfır varyans
+s20,sensor,W31,HPT Soğutma Havası Akışı,lbm/s,38.81627,0.180746,38.14,39.43,120,0.6576,0.7046,0.6576,Tutuldu (bilgi taşıyıcı)
+s21,sensor,W32,LPT Soğutma Havası Akışı,lbm/s,23.28971,0.108251,22.8942,23.6184,4745,0.6598,0.7073,0.6598,Tutuldu (bilgi taşıyıcı)

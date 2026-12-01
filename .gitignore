@@ -1,0 +1,18 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Ham ve işlenmiş büyük veri dosyaları (python run_pipeline.py otomatik indirir ve üretir)
+data/raw/*.zip
+data/raw/*.txt
+data/processed/*.parquet
+
+# Büyük ikili model ağırlıkları ve ara tahmin dosyaları
+models/*.joblib
+models/*.pt
+models/*.parquet
+
+*.log
+.DS_Store
+Thumbs.db

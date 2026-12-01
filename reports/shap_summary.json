@@ -1,0 +1,969 @@
+{
+  "xai_model_key": "xgboost",
+  "xai_model_name": "XGBoost (Gradient Boosting)",
+  "base_value": 86.84,
+  "global_sensor_importance": [
+    {
+      "group": "s11",
+      "label": "Sensör 11 (Ps30 — HPC Çıkış Statik Basıncı)",
+      "mean_abs_shap_cycles": 10.139
+    },
+    {
+      "group": "s4",
+      "label": "Sensör 4 (T50 — LPT Çıkış Toplam Sıcaklığı)",
+      "mean_abs_shap_cycles": 6.369
+    },
+    {
+      "group": "s15",
+      "label": "Sensör 15 (BPR — Bypass Oranı)",
+      "mean_abs_shap_cycles": 4.393
+    },
+    {
+      "group": "cycle",
+      "label": "Motor Çalışma Yaşı (Döngü Sayısı)",
+      "mean_abs_shap_cycles": 3.515
+    },
+    {
+      "group": "s13",
+      "label": "Sensör 13 (NRf — Düzeltilmiş Fan Devri)",
+      "mean_abs_shap_cycles": 3.495
+    },
+    {
+      "group": "s14",
+      "label": "Sensör 14 (NRc — Düzeltilmiş Çekirdek Devri)",
+      "mean_abs_shap_cycles": 3.229
+    },
+    {
+      "group": "s9",
+      "label": "Sensör 9 (Nc — Fiziksel Çekirdek Devri)",
+      "mean_abs_shap_cycles": 2.847
+    },
+    {
+      "group": "s2",
+      "label": "Sensör 2 (T24 — LPC Çıkış Toplam Sıcaklığı)",
+      "mean_abs_shap_cycles": 2.28
+    },
+    {
+      "group": "s20",
+      "label": "Sensör 20 (W31 — HPT Soğutma Havası Akışı)",
+      "mean_abs_shap_cycles": 2.242
+    },
+    {
+      "group": "s21",
+      "label": "Sensör 21 (W32 — LPT Soğutma Havası Akışı)",
+      "mean_abs_shap_cycles": 2.236
+    },
+    {
+      "group": "s12",
+      "label": "Sensör 12 (phi — Yakıt Akışı / Ps30 Oranı)",
+      "mean_abs_shap_cycles": 2.137
+    },
+    {
+      "group": "s8",
+      "label": "Sensör 8 (Nf — Fiziksel Fan Devri)",
+      "mean_abs_shap_cycles": 2.121
+    },
+    {
+      "group": "s3",
+      "label": "Sensör 3 (T30 — HPC Çıkış Toplam Sıcaklığı)",
+      "mean_abs_shap_cycles": 1.929
+    },
+    {
+      "group": "s17",
+      "label": "Sensör 17 (htBleed — Hava Tahliye Entalpisi)",
+      "mean_abs_shap_cycles": 1.386
+    },
+    {
+      "group": "s7",
+      "label": "Sensör 7 (P30 — HPC Çıkış Toplam Basıncı)",
+      "mean_abs_shap_cycles": 1.326
+    },
+    {
+      "group": "phys_fuel_temp_ratio",
+      "label": "Yakıt / Egzos Sıcaklık Oranı (phi / T50)",
+      "mean_abs_shap_cycles": 0.723
+    },
+    {
+      "group": "phys_hpc_pressure_ratio",
+      "label": "HPC Basınç Oranı (Ps30 / P30)",
+      "mean_abs_shap_cycles": 0.368
+    },
+    {
+      "group": "phys_speed_ratio",
+      "label": "Fan / Çekirdek Devir Oranı (Nf / Nc)",
+      "mean_abs_shap_cycles": 0.04
+    },
+    {
+      "group": "phys_thermal_ratio",
+      "label": "Termal Yük Oranı (T50 / T24)",
+      "mean_abs_shap_cycles": 0.019
+    },
+    {
+      "group": "phys_coolant_ratio",
+      "label": "HPT / LPT Soğutma Akış Oranı (W31 / W32)",
+      "mean_abs_shap_cycles": 0.007
+    }
+  ],
+  "critical_engine_diagnostics": [
+    {
+      "base_value": 86.84,
+      "predicted_rul": 5.2,
+      "top_negative_drivers": [
+        {
+          "group": "s11",
+          "label": "Sensör 11 (Ps30 — HPC Çıkış Statik Basıncı)",
+          "shap_cycles": -22.97,
+          "abs_share_pct": 25.4,
+          "neg_share_pct": 26.7,
+          "direction_tr": "yükseliş",
+          "sensor_value": 48.13,
+          "baseline_delta": 0.8715
+        },
+        {
+          "group": "s4",
+          "label": "Sensör 4 (T50 — LPT Çıkış Toplam Sıcaklığı)",
+          "shap_cycles": -13.2,
+          "abs_share_pct": 14.6,
+          "neg_share_pct": 15.3,
+          "direction_tr": "yükseliş",
+          "sensor_value": 1427.49,
+          "baseline_delta": 24.0529
+        },
+        {
+          "group": "s15",
+          "label": "Sensör 15 (BPR — Bypass Oranı)",
+          "shap_cycles": -8.42,
+          "abs_share_pct": 9.3,
+          "neg_share_pct": 9.8,
+          "direction_tr": "yükseliş",
+          "sensor_value": 8.516,
+          "baseline_delta": 0.1227
+        },
+        {
+          "group": "s13",
+          "label": "Sensör 13 (NRf — Düzeltilmiş Fan Devri)",
+          "shap_cycles": -5.25,
+          "abs_share_pct": 5.8,
+          "neg_share_pct": 6.1,
+          "direction_tr": "yükseliş",
+          "sensor_value": 2388.25,
+          "baseline_delta": 0.2643
+        },
+        {
+          "group": "s2",
+          "label": "Sensör 2 (T24 — LPC Çıkış Toplam Sıcaklığı)",
+          "shap_cycles": -5.1,
+          "abs_share_pct": 5.6,
+          "neg_share_pct": 5.9,
+          "direction_tr": "yükseliş",
+          "sensor_value": 643.74,
+          "baseline_delta": 1.5467
+        }
+      ],
+      "top_positive_drivers": [
+        {
+          "group": "cycle",
+          "label": "Motor Çalışma Yaşı (Döngü Sayısı)",
+          "shap_cycles": 4.4,
+          "abs_share_pct": 4.9,
+          "neg_share_pct": 0.0,
+          "direction_tr": "değişim",
+          "sensor_value": null,
+          "baseline_delta": null
+        }
+      ],
+      "all_contributions": [
+        {
+          "group": "s11",
+          "label": "Sensör 11 (Ps30 — HPC Çıkış Statik Basıncı)",
+          "shap_cycles": -22.97,
+          "abs_share_pct": 25.4,
+          "neg_share_pct": 26.7,
+          "direction_tr": "yükseliş",
+          "sensor_value": 48.13,
+          "baseline_delta": 0.8715
+        },
+        {
+          "group": "s4",
+          "label": "Sensör 4 (T50 — LPT Çıkış Toplam Sıcaklığı)",
+          "shap_cycles": -13.2,
+          "abs_share_pct": 14.6,
+          "neg_share_pct": 15.3,
+          "direction_tr": "yükseliş",
+          "sensor_value": 1427.49,
+          "baseline_delta": 24.0529
+        },
+        {
+          "group": "s15",
+          "label": "Sensör 15 (BPR — Bypass Oranı)",
+          "shap_cycles": -8.42,
+          "abs_share_pct": 9.3,
+          "neg_share_pct": 9.8,
+          "direction_tr": "yükseliş",
+          "sensor_value": 8.516,
+          "baseline_delta": 0.1227
+        },
+        {
+          "group": "s13",
+          "label": "Sensör 13 (NRf — Düzeltilmiş Fan Devri)",
+          "shap_cycles": -5.25,
+          "abs_share_pct": 5.8,
+          "neg_share_pct": 6.1,
+          "direction_tr": "yükseliş",
+          "sensor_value": 2388.25,
+          "baseline_delta": 0.2643
+        },
+        {
+          "group": "s2",
+          "label": "Sensör 2 (T24 — LPC Çıkış Toplam Sıcaklığı)",
+          "shap_cycles": -5.1,
+          "abs_share_pct": 5.6,
+          "neg_share_pct": 5.9,
+          "direction_tr": "yükseliş",
+          "sensor_value": 643.74,
+          "baseline_delta": 1.5467
+        },
+        {
+          "group": "s12",
+          "label": "Sensör 12 (phi — Yakıt Akışı / Ps30 Oranı)",
+          "shap_cycles": -4.86,
+          "abs_share_pct": 5.4,
+          "neg_share_pct": 5.6,
+          "direction_tr": "düşüş",
+          "sensor_value": 519.44,
+          "baseline_delta": -2.3974
+        },
+        {
+          "group": "s21",
+          "label": "Sensör 21 (W32 — LPT Soğutma Havası Akışı)",
+          "shap_cycles": -4.63,
+          "abs_share_pct": 5.1,
+          "neg_share_pct": 5.4,
+          "direction_tr": "düşüş",
+          "sensor_value": 23.064,
+          "baseline_delta": -0.2767
+        },
+        {
+          "group": "cycle",
+          "label": "Motor Çalışma Yaşı (Döngü Sayısı)",
+          "shap_cycles": 4.4,
+          "abs_share_pct": 4.9,
+          "neg_share_pct": 0.0,
+          "direction_tr": "değişim",
+          "sensor_value": null,
+          "baseline_delta": null
+        },
+        {
+          "group": "s20",
+          "label": "Sensör 20 (W31 — HPT Soğutma Havası Akışı)",
+          "shap_cycles": -4.18,
+          "abs_share_pct": 4.6,
+          "neg_share_pct": 4.9,
+          "direction_tr": "düşüş",
+          "sensor_value": 38.62,
+          "baseline_delta": -0.545
+        },
+        {
+          "group": "s8",
+          "label": "Sensör 8 (Nf — Fiziksel Fan Devri)",
+          "shap_cycles": -3.34,
+          "abs_share_pct": 3.7,
+          "neg_share_pct": 3.9,
+          "direction_tr": "yükseliş",
+          "sensor_value": 2388.29,
+          "baseline_delta": 0.2546
+        },
+        {
+          "group": "s3",
+          "label": "Sensör 3 (T30 — HPC Çıkış Toplam Sıcaklığı)",
+          "shap_cycles": -3.1,
+          "abs_share_pct": 3.4,
+          "neg_share_pct": 3.6,
+          "direction_tr": "yükseliş",
+          "sensor_value": 1600.38,
+          "baseline_delta": 16.291
+        },
+        {
+          "group": "s17",
+          "label": "Sensör 17 (htBleed — Hava Tahliye Entalpisi)",
+          "shap_cycles": -2.87,
+          "abs_share_pct": 3.2,
+          "neg_share_pct": 3.3,
+          "direction_tr": "yükseliş",
+          "sensor_value": 397.0,
+          "baseline_delta": 4.2215
+        },
+        {
+          "group": "s7",
+          "label": "Sensör 7 (P30 — HPC Çıkış Toplam Basıncı)",
+          "shap_cycles": -2.28,
+          "abs_share_pct": 2.5,
+          "neg_share_pct": 2.7,
+          "direction_tr": "düşüş",
+          "sensor_value": 551.77,
+          "baseline_delta": -3.3203
+        },
+        {
+          "group": "phys_fuel_temp_ratio",
+          "label": "Yakıt / Egzos Sıcaklık Oranı (phi / T50)",
+          "shap_cycles": -2.04,
+          "abs_share_pct": 2.3,
+          "neg_share_pct": 2.4,
+          "direction_tr": "değişim",
+          "sensor_value": null,
+          "baseline_delta": null
+        },
+        {
+          "group": "s14",
+          "label": "Sensör 14 (NRc — Düzeltilmiş Çekirdek Devri)",
+          "shap_cycles": -2.01,
+          "abs_share_pct": 2.2,
+          "neg_share_pct": 2.3,
+          "direction_tr": "düşüş",
+          "sensor_value": 8122.11,
+          "baseline_delta": -23.5388
+        },
+        {
+          "group": "phys_hpc_pressure_ratio",
+          "label": "HPC Basınç Oranı (Ps30 / P30)",
+          "shap_cycles": -1.26,
+          "abs_share_pct": 1.4,
+          "neg_share_pct": 1.5,
+          "direction_tr": "değişim",
+          "sensor_value": null,
+          "baseline_delta": null
+        },
+        {
+          "group": "s9",
+          "label": "Sensör 9 (Nc — Fiziksel Çekirdek Devri)",
+          "shap_cycles": -0.55,
+          "abs_share_pct": 0.6,
+          "neg_share_pct": 0.6,
+          "direction_tr": "düşüş",
+          "sensor_value": 9036.27,
+          "baseline_delta": -27.097
+        },
+        {
+          "group": "phys_thermal_ratio",
+          "label": "Termal Yük Oranı (T50 / T24)",
+          "shap_cycles": 0.03,
+          "abs_share_pct": 0.0,
+          "neg_share_pct": 0.0,
+          "direction_tr": "değişim",
+          "sensor_value": null,
+          "baseline_delta": null
+        },
+        {
+          "group": "phys_speed_ratio",
+          "label": "Fan / Çekirdek Devir Oranı (Nf / Nc)",
+          "shap_cycles": 0.02,
+          "abs_share_pct": 0.0,
+          "neg_share_pct": 0.0,
+          "direction_tr": "değişim",
+          "sensor_value": null,
+          "baseline_delta": null
+        },
+        {
+          "group": "phys_coolant_ratio",
+          "label": "HPT / LPT Soğutma Akış Oranı (W31 / W32)",
+          "shap_cycles": -0.0,
+          "abs_share_pct": 0.0,
+          "neg_share_pct": 0.0,
+          "direction_tr": "değişim",
+          "sensor_value": null,
+          "baseline_delta": null
+        }
+      ],
+      "diagnostic_lines": [
+        "**Sensör 11 (Ps30 — HPC Çıkış Statik Basıncı)** değerindeki **yükseliş**, kalan faydalı ömrü yaklaşık **-23.0 döngü** azalttı (toplam ömür düşüşünün **%26.7**'i).",
+        "**Sensör 4 (T50 — LPT Çıkış Toplam Sıcaklığı)** değerindeki **yükseliş**, kalan faydalı ömrü yaklaşık **-13.2 döngü** azalttı (toplam ömür düşüşünün **%15.3**'i).",
+        "**Sensör 15 (BPR — Bypass Oranı)** değerindeki **yükseliş**, kalan faydalı ömrü yaklaşık **-8.4 döngü** azalttı (toplam ömür düşüşünün **%9.8**'i).",
+        "**Sensör 13 (NRf — Düzeltilmiş Fan Devri)** değerindeki **yükseliş**, kalan faydalı ömrü yaklaşık **-5.2 döngü** azalttı (toplam ömür düşüşünün **%6.1**'i).",
+        "**Sensör 2 (T24 — LPC Çıkış Toplam Sıcaklığı)** değerindeki **yükseliş**, kalan faydalı ömrü yaklaşık **-5.1 döngü** azalttı (toplam ömür düşüşünün **%5.9**'i)."
+      ],
+      "protective_lines": [
+        "**Motor Çalışma Yaşı (Döngü Sayısı)** sağlıklı seyriyle kalan ömrü **+4.4 döngü** destekledi."
+      ],
+      "unit_id": 34,
+      "cycle": 203,
+      "true_rul": 7.0
+    },
+    {
+      "base_value": 86.84,
+      "predicted_rul": 9.25,
+      "top_negative_drivers": [
+        {
+          "group": "s11",
+          "label": "Sensör 11 (Ps30 — HPC Çıkış Statik Basıncı)",
+          "shap_cycles": -22.67,
+          "abs_share_pct": 26.2,
+          "neg_share_pct": 27.7,
+          "direction_tr": "yükseliş",
+          "sensor_value": 47.78,
+          "baseline_delta": 0.6068
+        },
+        {
+          "group": "s4",
+          "label": "Sensör 4 (T50 — LPT Çıkış Toplam Sıcaklığı)",
+          "shap_cycles": -13.37,
+          "abs_share_pct": 15.5,
+          "neg_share_pct": 16.3,
+          "direction_tr": "yükseliş",
+          "sensor_value": 1420.66,
+          "baseline_delta": 25.6182
+        },
+        {
+          "group": "s15",
+          "label": "Sensör 15 (BPR — Bypass Oranı)",
+          "shap_cycles": -7.83,
+          "abs_share_pct": 9.1,
+          "neg_share_pct": 9.6,
+          "direction_tr": "yükseliş",
+          "sensor_value": 8.502,
+          "baseline_delta": 0.072
+        },
+        {
+          "group": "s2",
+          "label": "Sensör 2 (T24 — LPC Çıkış Toplam Sıcaklığı)",
+          "shap_cycles": -4.76,
+          "abs_share_pct": 5.5,
+          "neg_share_pct": 5.8,
+          "direction_tr": "yükseliş",
+          "sensor_value": 643.31,
+          "baseline_delta": 1.1353
+        },
+        {
+          "group": "s13",
+          "label": "Sensör 13 (NRf — Düzeltilmiş Fan Devri)",
+          "shap_cycles": -4.35,
+          "abs_share_pct": 5.0,
+          "neg_share_pct": 5.3,
+          "direction_tr": "yükseliş",
+          "sensor_value": 2388.22,
+          "baseline_delta": 0.1823
+        }
+      ],
+      "top_positive_drivers": [
+        {
+          "group": "cycle",
+          "label": "Motor Çalışma Yaşı (Döngü Sayısı)",
+          "shap_cycles": 4.41,
+          "abs_share_pct": 5.1,
+          "neg_share_pct": 0.0,
+          "direction_tr": "değişim",
+          "sensor_value": null,
+          "baseline_delta": null
+        }
+      ],
+      "all_contributions": [
+        {
+          "group": "s11",
+          "label": "Sensör 11 (Ps30 — HPC Çıkış Statik Basıncı)",
+          "shap_cycles": -22.67,
+          "abs_share_pct": 26.2,
+          "neg_share_pct": 27.7,
+          "direction_tr": "yükseliş",
+          "sensor_value": 47.78,
+          "baseline_delta": 0.6068
+        },
+        {
+          "group": "s4",
+          "label": "Sensör 4 (T50 — LPT Çıkış Toplam Sıcaklığı)",
+          "shap_cycles": -13.37,
+          "abs_share_pct": 15.5,
+          "neg_share_pct": 16.3,
+          "direction_tr": "yükseliş",
+          "sensor_value": 1420.66,
+          "baseline_delta": 25.6182
+        },
+        {
+          "group": "s15",
+          "label": "Sensör 15 (BPR — Bypass Oranı)",
+          "shap_cycles": -7.83,
+          "abs_share_pct": 9.1,
+          "neg_share_pct": 9.6,
+          "direction_tr": "yükseliş",
+          "sensor_value": 8.502,
+          "baseline_delta": 0.072
+        },
+        {
+          "group": "s2",
+          "label": "Sensör 2 (T24 — LPC Çıkış Toplam Sıcaklığı)",
+          "shap_cycles": -4.76,
+          "abs_share_pct": 5.5,
+          "neg_share_pct": 5.8,
+          "direction_tr": "yükseliş",
+          "sensor_value": 643.31,
+          "baseline_delta": 1.1353
+        },
+        {
+          "group": "cycle",
+          "label": "Motor Çalışma Yaşı (Döngü Sayısı)",
+          "shap_cycles": 4.41,
+          "abs_share_pct": 5.1,
+          "neg_share_pct": 0.0,
+          "direction_tr": "değişim",
+          "sensor_value": null,
+          "baseline_delta": null
+        },
+        {
+          "group": "s13",
+          "label": "Sensör 13 (NRf — Düzeltilmiş Fan Devri)",
+          "shap_cycles": -4.35,
+          "abs_share_pct": 5.0,
+          "neg_share_pct": 5.3,
+          "direction_tr": "yükseliş",
+          "sensor_value": 2388.22,
+          "baseline_delta": 0.1823
+        },
+        {
+          "group": "s12",
+          "label": "Sensör 12 (phi — Yakıt Akışı / Ps30 Oranı)",
+          "shap_cycles": -4.34,
+          "abs_share_pct": 5.0,
+          "neg_share_pct": 5.3,
+          "direction_tr": "düşüş",
+          "sensor_value": 519.55,
+          "baseline_delta": -2.6115
+        },
+        {
+          "group": "s21",
+          "label": "Sensör 21 (W32 — LPT Soğutma Havası Akışı)",
+          "shap_cycles": -4.13,
+          "abs_share_pct": 4.8,
+          "neg_share_pct": 5.0,
+          "direction_tr": "düşüş",
+          "sensor_value": 23.11,
+          "baseline_delta": -0.2432
+        },
+        {
+          "group": "s20",
+          "label": "Sensör 20 (W31 — HPT Soğutma Havası Akışı)",
+          "shap_cycles": -3.84,
+          "abs_share_pct": 4.4,
+          "neg_share_pct": 4.7,
+          "direction_tr": "düşüş",
+          "sensor_value": 38.53,
+          "baseline_delta": -0.4175
+        },
+        {
+          "group": "s8",
+          "label": "Sensör 8 (Nf — Fiziksel Fan Devri)",
+          "shap_cycles": -3.02,
+          "abs_share_pct": 3.5,
+          "neg_share_pct": 3.7,
+          "direction_tr": "yükseliş",
+          "sensor_value": 2388.18,
+          "baseline_delta": 0.1599
+        },
+        {
+          "group": "s3",
+          "label": "Sensör 3 (T30 — HPC Çıkış Toplam Sıcaklığı)",
+          "shap_cycles": -2.92,
+          "abs_share_pct": 3.4,
+          "neg_share_pct": 3.6,
+          "direction_tr": "yükseliş",
+          "sensor_value": 1598.19,
+          "baseline_delta": 13.7322
+        },
+        {
+          "group": "s9",
+          "label": "Sensör 9 (Nc — Fiziksel Çekirdek Devri)",
+          "shap_cycles": -2.81,
+          "abs_share_pct": 3.3,
+          "neg_share_pct": 3.4,
+          "direction_tr": "yükseliş",
+          "sensor_value": 9090.98,
+          "baseline_delta": 20.6305
+        },
+        {
+          "group": "s7",
+          "label": "Sensör 7 (P30 — HPC Çıkış Toplam Basıncı)",
+          "shap_cycles": -2.74,
+          "abs_share_pct": 3.2,
+          "neg_share_pct": 3.3,
+          "direction_tr": "düşüş",
+          "sensor_value": 551.48,
+          "baseline_delta": -2.7096
+        },
+        {
+          "group": "s17",
+          "label": "Sensör 17 (htBleed — Hava Tahliye Entalpisi)",
+          "shap_cycles": -2.52,
+          "abs_share_pct": 2.9,
+          "neg_share_pct": 3.1,
+          "direction_tr": "yükseliş",
+          "sensor_value": 395.0,
+          "baseline_delta": 3.0596
+        },
+        {
+          "group": "phys_fuel_temp_ratio",
+          "label": "Yakıt / Egzos Sıcaklık Oranı (phi / T50)",
+          "shap_cycles": -1.89,
+          "abs_share_pct": 2.2,
+          "neg_share_pct": 2.3,
+          "direction_tr": "değişim",
+          "sensor_value": null,
+          "baseline_delta": null
+        },
+        {
+          "group": "phys_hpc_pressure_ratio",
+          "label": "HPC Basınç Oranı (Ps30 / P30)",
+          "shap_cycles": -0.6,
+          "abs_share_pct": 0.7,
+          "neg_share_pct": 0.7,
+          "direction_tr": "değişim",
+          "sensor_value": null,
+          "baseline_delta": null
+        },
+        {
+          "group": "s14",
+          "label": "Sensör 14 (NRc — Düzeltilmiş Çekirdek Devri)",
+          "shap_cycles": -0.16,
+          "abs_share_pct": 0.2,
+          "neg_share_pct": 0.2,
+          "direction_tr": "yükseliş",
+          "sensor_value": 8157.84,
+          "baseline_delta": 6.072
+        },
+        {
+          "group": "phys_speed_ratio",
+          "label": "Fan / Çekirdek Devir Oranı (Nf / Nc)",
+          "shap_cycles": -0.09,
+          "abs_share_pct": 0.1,
+          "neg_share_pct": 0.1,
+          "direction_tr": "değişim",
+          "sensor_value": null,
+          "baseline_delta": null
+        },
+        {
+          "group": "phys_thermal_ratio",
+          "label": "Termal Yük Oranı (T50 / T24)",
+          "shap_cycles": 0.03,
+          "abs_share_pct": 0.0,
+          "neg_share_pct": 0.0,
+          "direction_tr": "değişim",
+          "sensor_value": null,
+          "baseline_delta": null
+        },
+        {
+          "group": "phys_coolant_ratio",
+          "label": "HPT / LPT Soğutma Akış Oranı (W31 / W32)",
+          "shap_cycles": 0.0,
+          "abs_share_pct": 0.0,
+          "neg_share_pct": 0.0,
+          "direction_tr": "değişim",
+          "sensor_value": null,
+          "baseline_delta": null
+        }
+      ],
+      "diagnostic_lines": [
+        "**Sensör 11 (Ps30 — HPC Çıkış Statik Basıncı)** değerindeki **yükseliş**, kalan faydalı ömrü yaklaşık **-22.7 döngü** azalttı (toplam ömür düşüşünün **%27.7**'i).",
+        "**Sensör 4 (T50 — LPT Çıkış Toplam Sıcaklığı)** değerindeki **yükseliş**, kalan faydalı ömrü yaklaşık **-13.4 döngü** azalttı (toplam ömür düşüşünün **%16.3**'i).",
+        "**Sensör 15 (BPR — Bypass Oranı)** değerindeki **yükseliş**, kalan faydalı ömrü yaklaşık **-7.8 döngü** azalttı (toplam ömür düşüşünün **%9.6**'i).",
+        "**Sensör 2 (T24 — LPC Çıkış Toplam Sıcaklığı)** değerindeki **yükseliş**, kalan faydalı ömrü yaklaşık **-4.8 döngü** azalttı (toplam ömür düşüşünün **%5.8**'i).",
+        "**Sensör 13 (NRf — Düzeltilmiş Fan Devri)** değerindeki **yükseliş**, kalan faydalı ömrü yaklaşık **-4.3 döngü** azalttı (toplam ömür düşüşünün **%5.3**'i)."
+      ],
+      "protective_lines": [
+        "**Motor Çalışma Yaşı (Döngü Sayısı)** sağlıklı seyriyle kalan ömrü **+4.4 döngü** destekledi."
+      ],
+      "unit_id": 31,
+      "cycle": 196,
+      "true_rul": 8.0
+    },
+    {
+      "base_value": 86.84,
+      "predicted_rul": 5.53,
+      "top_negative_drivers": [
+        {
+          "group": "s11",
+          "label": "Sensör 11 (Ps30 — HPC Çıkış Statik Basıncı)",
+          "shap_cycles": -22.81,
+          "abs_share_pct": 24.5,
+          "neg_share_pct": 26.2,
+          "direction_tr": "yükseliş",
+          "sensor_value": 48.11,
+          "baseline_delta": 0.812
+        },
+        {
+          "group": "s4",
+          "label": "Sensör 4 (T50 — LPT Çıkış Toplam Sıcaklığı)",
+          "shap_cycles": -14.44,
+          "abs_share_pct": 15.5,
+          "neg_share_pct": 16.6,
+          "direction_tr": "yükseliş",
+          "sensor_value": 1427.83,
+          "baseline_delta": 25.6705
+        },
+        {
+          "group": "s15",
+          "label": "Sensör 15 (BPR — Bypass Oranı)",
+          "shap_cycles": -8.88,
+          "abs_share_pct": 9.6,
+          "neg_share_pct": 10.2,
+          "direction_tr": "yükseliş",
+          "sensor_value": 8.499,
+          "baseline_delta": 0.0935
+        },
+        {
+          "group": "s2",
+          "label": "Sensör 2 (T24 — LPC Çıkış Toplam Sıcaklığı)",
+          "shap_cycles": -5.29,
+          "abs_share_pct": 5.7,
+          "neg_share_pct": 6.1,
+          "direction_tr": "yükseliş",
+          "sensor_value": 643.49,
+          "baseline_delta": 1.1512
+        },
+        {
+          "group": "s12",
+          "label": "Sensör 12 (phi — Yakıt Akışı / Ps30 Oranı)",
+          "shap_cycles": -4.8,
+          "abs_share_pct": 5.2,
+          "neg_share_pct": 5.5,
+          "direction_tr": "düşüş",
+          "sensor_value": 519.67,
+          "baseline_delta": -2.1795
+        }
+      ],
+      "top_positive_drivers": [
+        {
+          "group": "cycle",
+          "label": "Motor Çalışma Yaşı (Döngü Sayısı)",
+          "shap_cycles": 5.03,
+          "abs_share_pct": 5.4,
+          "neg_share_pct": 0.0,
+          "direction_tr": "değişim",
+          "sensor_value": null,
+          "baseline_delta": null
+        },
+        {
+          "group": "s14",
+          "label": "Sensör 14 (NRc — Düzeltilmiş Çekirdek Devri)",
+          "shap_cycles": 0.76,
+          "abs_share_pct": 0.8,
+          "neg_share_pct": 0.0,
+          "direction_tr": "yükseliş",
+          "sensor_value": 8148.37,
+          "baseline_delta": 0.555
+        }
+      ],
+      "all_contributions": [
+        {
+          "group": "s11",
+          "label": "Sensör 11 (Ps30 — HPC Çıkış Statik Basıncı)",
+          "shap_cycles": -22.81,
+          "abs_share_pct": 24.5,
+          "neg_share_pct": 26.2,
+          "direction_tr": "yükseliş",
+          "sensor_value": 48.11,
+          "baseline_delta": 0.812
+        },
+        {
+          "group": "s4",
+          "label": "Sensör 4 (T50 — LPT Çıkış Toplam Sıcaklığı)",
+          "shap_cycles": -14.44,
+          "abs_share_pct": 15.5,
+          "neg_share_pct": 16.6,
+          "direction_tr": "yükseliş",
+          "sensor_value": 1427.83,
+          "baseline_delta": 25.6705
+        },
+        {
+          "group": "s15",
+          "label": "Sensör 15 (BPR — Bypass Oranı)",
+          "shap_cycles": -8.88,
+          "abs_share_pct": 9.6,
+          "neg_share_pct": 10.2,
+          "direction_tr": "yükseliş",
+          "sensor_value": 8.499,
+          "baseline_delta": 0.0935
+        },
+        {
+          "group": "s2",
+          "label": "Sensör 2 (T24 — LPC Çıkış Toplam Sıcaklığı)",
+          "shap_cycles": -5.29,
+          "abs_share_pct": 5.7,
+          "neg_share_pct": 6.1,
+          "direction_tr": "yükseliş",
+          "sensor_value": 643.49,
+          "baseline_delta": 1.1512
+        },
+        {
+          "group": "cycle",
+          "label": "Motor Çalışma Yaşı (Döngü Sayısı)",
+          "shap_cycles": 5.03,
+          "abs_share_pct": 5.4,
+          "neg_share_pct": 0.0,
+          "direction_tr": "değişim",
+          "sensor_value": null,
+          "baseline_delta": null
+        },
+        {
+          "group": "s12",
+          "label": "Sensör 12 (phi — Yakıt Akışı / Ps30 Oranı)",
+          "shap_cycles": -4.8,
+          "abs_share_pct": 5.2,
+          "neg_share_pct": 5.5,
+          "direction_tr": "düşüş",
+          "sensor_value": 519.67,
+          "baseline_delta": -2.1795
+        },
+        {
+          "group": "s13",
+          "label": "Sensör 13 (NRf — Düzeltilmiş Fan Devri)",
+          "shap_cycles": -4.67,
+          "abs_share_pct": 5.0,
+          "neg_share_pct": 5.4,
+          "direction_tr": "yükseliş",
+          "sensor_value": 2388.22,
+          "baseline_delta": 0.1964
+        },
+        {
+          "group": "s21",
+          "label": "Sensör 21 (W32 — LPT Soğutma Havası Akışı)",
+          "shap_cycles": -4.64,
+          "abs_share_pct": 5.0,
+          "neg_share_pct": 5.3,
+          "direction_tr": "düşüş",
+          "sensor_value": 23.154,
+          "baseline_delta": -0.2524
+        },
+        {
+          "group": "s20",
+          "label": "Sensör 20 (W31 — HPT Soğutma Havası Akışı)",
+          "shap_cycles": -4.17,
+          "abs_share_pct": 4.5,
+          "neg_share_pct": 4.8,
+          "direction_tr": "düşüş",
+          "sensor_value": 38.46,
+          "baseline_delta": -0.4935
+        },
+        {
+          "group": "s3",
+          "label": "Sensör 3 (T30 — HPC Çıkış Toplam Sıcaklığı)",
+          "shap_cycles": -4.03,
+          "abs_share_pct": 4.3,
+          "neg_share_pct": 4.6,
+          "direction_tr": "yükseliş",
+          "sensor_value": 1598.35,
+          "baseline_delta": 12.5818
+        },
+        {
+          "group": "s8",
+          "label": "Sensör 8 (Nf — Fiziksel Fan Devri)",
+          "shap_cycles": -3.32,
+          "abs_share_pct": 3.6,
+          "neg_share_pct": 3.8,
+          "direction_tr": "yükseliş",
+          "sensor_value": 2388.2,
+          "baseline_delta": 0.1762
+        },
+        {
+          "group": "s7",
+          "label": "Sensör 7 (P30 — HPC Çıkış Toplam Basıncı)",
+          "shap_cycles": -3.09,
+          "abs_share_pct": 3.3,
+          "neg_share_pct": 3.6,
+          "direction_tr": "düşüş",
+          "sensor_value": 551.53,
+          "baseline_delta": -2.7343
+        },
+        {
+          "group": "s17",
+          "label": "Sensör 17 (htBleed — Hava Tahliye Entalpisi)",
+          "shap_cycles": -2.85,
+          "abs_share_pct": 3.1,
+          "neg_share_pct": 3.3,
+          "direction_tr": "yükseliş",
+          "sensor_value": 397.0,
+          "baseline_delta": 3.4845
+        },
+        {
+          "group": "phys_fuel_temp_ratio",
+          "label": "Yakıt / Egzos Sıcaklık Oranı (phi / T50)",
+          "shap_cycles": -2.17,
+          "abs_share_pct": 2.3,
+          "neg_share_pct": 2.5,
+          "direction_tr": "değişim",
+          "sensor_value": null,
+          "baseline_delta": null
+        },
+        {
+          "group": "phys_hpc_pressure_ratio",
+          "label": "HPC Basınç Oranı (Ps30 / P30)",
+          "shap_cycles": -1.25,
+          "abs_share_pct": 1.3,
+          "neg_share_pct": 1.4,
+          "direction_tr": "değişim",
+          "sensor_value": null,
+          "baseline_delta": null
+        },
+        {
+          "group": "s14",
+          "label": "Sensör 14 (NRc — Düzeltilmiş Çekirdek Devri)",
+          "shap_cycles": 0.76,
+          "abs_share_pct": 0.8,
+          "neg_share_pct": 0.0,
+          "direction_tr": "yükseliş",
+          "sensor_value": 8148.37,
+          "baseline_delta": 0.555
+        },
+        {
+          "group": "s9",
+          "label": "Sensör 9 (Nc — Fiziksel Çekirdek Devri)",
+          "shap_cycles": -0.69,
+          "abs_share_pct": 0.7,
+          "neg_share_pct": 0.8,
+          "direction_tr": "yükseliş",
+          "sensor_value": 9075.26,
+          "baseline_delta": 9.2474
+        },
+        {
+          "group": "phys_speed_ratio",
+          "label": "Fan / Çekirdek Devir Oranı (Nf / Nc)",
+          "shap_cycles": -0.03,
+          "abs_share_pct": 0.0,
+          "neg_share_pct": 0.0,
+          "direction_tr": "değişim",
+          "sensor_value": null,
+          "baseline_delta": null
+        },
+        {
+          "group": "phys_thermal_ratio",
+          "label": "Termal Yük Oranı (T50 / T24)",
+          "shap_cycles": 0.02,
+          "abs_share_pct": 0.0,
+          "neg_share_pct": 0.0,
+          "direction_tr": "değişim",
+          "sensor_value": null,
+          "baseline_delta": null
+        },
+        {
+          "group": "phys_coolant_ratio",
+          "label": "HPT / LPT Soğutma Akış Oranı (W31 / W32)",
+          "shap_cycles": -0.02,
+          "abs_share_pct": 0.0,
+          "neg_share_pct": 0.0,
+          "direction_tr": "değişim",
+          "sensor_value": null,
+          "baseline_delta": null
+        }
+      ],
+      "diagnostic_lines": [
+        "**Sensör 11 (Ps30 — HPC Çıkış Statik Basıncı)** değerindeki **yükseliş**, kalan faydalı ömrü yaklaşık **-22.8 döngü** azalttı (toplam ömür düşüşünün **%26.2**'i).",
+        "**Sensör 4 (T50 — LPT Çıkış Toplam Sıcaklığı)** değerindeki **yükseliş**, kalan faydalı ömrü yaklaşık **-14.4 döngü** azalttı (toplam ömür düşüşünün **%16.6**'i).",
+        "**Sensör 15 (BPR — Bypass Oranı)** değerindeki **yükseliş**, kalan faydalı ömrü yaklaşık **-8.9 döngü** azalttı (toplam ömür düşüşünün **%10.2**'i).",
+        "**Sensör 2 (T24 — LPC Çıkış Toplam Sıcaklığı)** değerindeki **yükseliş**, kalan faydalı ömrü yaklaşık **-5.3 döngü** azalttı (toplam ömür düşüşünün **%6.1**'i).",
+        "**Sensör 12 (phi — Yakıt Akışı / Ps30 Oranı)** değerindeki **düşüş**, kalan faydalı ömrü yaklaşık **-4.8 döngü** azalttı (toplam ömür düşüşünün **%5.5**'i)."
+      ],
+      "protective_lines": [
+        "**Motor Çalışma Yaşı (Döngü Sayısı)** sağlıklı seyriyle kalan ömrü **+5.0 döngü** destekledi.",
+        "**Sensör 14 (NRc — Düzeltilmiş Çekirdek Devri)** sağlıklı seyriyle kalan ömrü **+0.8 döngü** destekledi."
+      ],
+      "unit_id": 81,
+      "cycle": 213,
+      "true_rul": 8.0
+    }
+  ]
+}
